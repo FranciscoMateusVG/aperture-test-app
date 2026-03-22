@@ -1,5 +1,5 @@
 services:
-  aperture-test:
+  aperture-test-app-caa3a0:
     build: .
     restart: unless-stopped
-    container_name: aperture-test-app
+    container_name: aperture-test-app-caa3a0
